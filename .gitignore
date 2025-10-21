@@ -1,0 +1,31 @@
+# Node (if used)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# IDEs and editors
+.vscode/
+*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Images or build artifacts you might not want in repo (uncomment if needed)
+# dist/
+# build/
